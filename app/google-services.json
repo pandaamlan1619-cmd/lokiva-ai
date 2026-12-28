@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430638492356",
+    "project_id": "lokiva-ai",
+    "storage_bucket": "lokiva-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430638492356:android:2f7a43c0bece2076b0f791",
+        "android_client_info": {
+          "package_name": "com.lokiva.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFSSEDtlHKk7MENeNI_6Ltty4H24pKn3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
